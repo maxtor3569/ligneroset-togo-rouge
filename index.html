@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Test modèles image — Togo rouge</title>
+<title>Togo rouge — comparatif de rendus</title>
 <style>
   :root { --bg:#0f0f10; --card:#1a1a1c; --line:#2a2a2e; --txt:#ececec; --muted:#9a9aa0; --accent:#e11d2a; --ok:#3ecf7a; --warn:#f5a623; --prem:#c9a227; }
   * { box-sizing:border-box; }
@@ -18,28 +18,21 @@
 
   .hero { display:flex; gap:20px; align-items:center; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; flex-wrap:wrap; }
   .hero img { width:150px; height:150px; object-fit:cover; border-radius:10px; cursor:zoom-in; }
-  .chip { display:inline-block; font-variant-numeric:tabular-nums; background:#920C13; color:#fff; border-radius:6px; padding:3px 10px; font-size:13px; margin-top:6px; }
 
   table { border-collapse:collapse; width:100%; font-size:14px; margin-top:8px; }
   th,td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); }
   th { color:var(--muted); font-weight:600; }
-  td.num { font-variant-numeric:tabular-nums; }
   tr.win td { background:rgba(62,207,122,.07); }
   .badge { font-size:11px; padding:2px 8px; border-radius:999px; }
   .b-ok { background:rgba(62,207,122,.16); color:var(--ok); }
-  .b-mid { background:rgba(245,166,35,.16); color:var(--warn); }
   .tag-val { color:var(--ok); font-weight:700; }
   .tag-prem { color:var(--prem); font-weight:700; }
-
-  .price { font-variant-numeric:tabular-nums; border-radius:999px; padding:3px 11px; font-size:13px; background:#2a2a2e; color:#fff; }
-  .price.cheap { background:rgba(62,207,122,.16); color:var(--ok); }
-  .price.prem { background:rgba(201,162,39,.16); color:#e8cf72; }
-  .price.hi { background:rgba(225,29,42,.18); color:#ff8b93; }
+  .spd { font-variant-numeric:tabular-nums; border-radius:999px; padding:3px 11px; font-size:13px; background:#2a2a2e; color:#cfcfd4; }
 
   .balist { display:grid; gap:14px; }
   .ba { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
   .ba img { width:100%; display:block; cursor:zoom-in; }
-  .ba .cap { padding:9px 12px; font-size:13px; color:var(--muted); display:flex; justify-content:space-between; align-items:center; }
+  .ba .cap { padding:9px 12px; font-size:13px; color:var(--muted); }
   .ba .cap b { color:var(--txt); }
 
   footer { max-width:1240px; margin:0 auto; padding:24px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
@@ -49,101 +42,95 @@
 </head>
 <body>
 <header>
-  <h1>Test modèles image — Petite banquette <span>Togo</span> en rouge</h1>
-  <p class="sub">Ligne Roset · réf. 1178 (variante 220167) · vues 1-2-3 · réhabillage dans le tissu rouge fourni · 6 modèles comparés</p>
+  <h1>Petite banquette <span>Togo</span> — réhabillage en rouge</h1>
+  <p class="sub">Ligne Roset · réf. 1178 (variante 220167) · vues 1-2-3 · réhabillage dans le tissu rouge fourni · comparatif de rendus IA</p>
 </header>
 
 <section>
   <div class="hero">
     <img src="source/fabric_rouge.jpg" alt="swatch">
     <div>
-      <b>Couleur cible — swatch fourni</b><br>
-      <span class="sub">c_115.jpg · le tissu à reproduire, passé en 2ᵉ image de référence à chaque modèle</span><br>
-      <span class="chip">teinte moyenne #920C13 — crimson saturé</span>
+      <b>Couleur cible — tissu fourni</b><br>
+      <span class="sub">le tissu à reproduire, donné en référence à chaque rendu</span>
     </div>
   </div>
 </section>
 
 <section>
-  <h2>Synthèse prix / qualité — 6 modèles</h2>
+  <h2>Vue d'ensemble</h2>
   <table>
-    <tr><th>Modèle</th><th>Plateforme</th><th>Prix / image</th><th>3 vues</th><th>Vitesse</th><th>Fidélité forme</th><th>Couleur</th><th></th></tr>
-    <tr class="win"><td>nano-banana</td><td>Replicate (Google)</td><td class="num">~0,039 $</td><td class="num">~0,12 $</td><td>~8 s</td><td><span class="badge b-ok">excellente</span></td><td>rouge vif</td><td><span class="tag-val">★ value</span></td></tr>
-    <tr><td>Qwen-Image-Edit-Plus</td><td>Replicate (Alibaba 🇨🇳)</td><td class="num">~0,03 $</td><td class="num">~0,09 $</td><td>~8 s</td><td><span class="badge b-ok">excellente</span></td><td>rouge vif (rosé)</td><td><span class="tag-val">value</span></td></tr>
-    <tr><td>Seedream 4.5</td><td>Replicate (ByteDance 🇨🇳)</td><td class="num">~0,04 $</td><td class="num">~0,12 $</td><td>~30 s · 2K</td><td><span class="badge b-ok">excellente</span></td><td>crimson profond</td><td><span class="tag-prem">premium</span></td></tr>
-    <tr><td>FLUX.2 Pro</td><td>Replicate (Black Forest)</td><td class="num">~0,05 $</td><td class="num">~0,15 $</td><td>~16 s</td><td><span class="badge b-ok">excellente</span></td><td>rouge brillant satiné</td><td></td></tr>
-    <tr><td>Nano Banana Pro</td><td>Replicate (Google)</td><td class="num">~0,134 $</td><td class="num">~0,40 $</td><td>~30 s · 2K</td><td><span class="badge b-ok">excellente</span></td><td>rouge net 2K</td><td><span class="tag-prem">★ premium</span></td></tr>
-    <tr><td>gpt-image-2 <small>(high)</small></td><td>OpenAI</td><td class="num">~0,24 $</td><td class="num">~0,71 $</td><td>~170 s</td><td><span class="badge b-ok">excellente</span></td><td>rouge correct</td><td></td></tr>
+    <tr><th>Modèle</th><th>Vitesse</th><th>Fidélité forme</th><th>Couleur</th><th></th></tr>
+    <tr class="win"><td>nano-banana</td><td>très rapide</td><td><span class="badge b-ok">excellente</span></td><td>rouge vif</td><td><span class="tag-val">★ recommandé</span></td></tr>
+    <tr><td>Qwen-Image-Edit-Plus</td><td>très rapide</td><td><span class="badge b-ok">excellente</span></td><td>rouge vif (légèrement rosé)</td><td></td></tr>
+    <tr><td>Seedream 4.5</td><td>rapide · 2K</td><td><span class="badge b-ok">excellente</span></td><td>crimson profond, le + photoréaliste</td><td><span class="tag-prem">premium</span></td></tr>
+    <tr><td>FLUX.2 Pro</td><td>rapide</td><td><span class="badge b-ok">excellente</span></td><td>rouge brillant satiné</td><td></td></tr>
+    <tr><td>Nano Banana Pro</td><td>rapide · 2K</td><td><span class="badge b-ok">excellente</span></td><td>rouge net 2K</td><td><span class="tag-prem">premium</span></td></tr>
+    <tr><td>gpt-image-2 (high)</td><td>plus lent</td><td><span class="badge b-ok">excellente</span></td><td>rouge correct</td><td></td></tr>
   </table>
-  <p class="h2sub" style="margin-top:10px">
-    <b>Imagen 4 (Google) non testé</b> : c'est un modèle <em>text-to-image</em> (pas d'image en entrée sur Replicate) → il inventerait un canapé au lieu d'éditer le vrai Togo. Inadapté au recoloring fidèle.<br>
-    <em>z-image-turbo retiré (1 seule image en entrée, ne prend pas le swatch).</em>
-  </p>
 </section>
 
 <section>
-  <h2>nano-banana <span class="tag-val">★ meilleur rapport prix/qualité</span> <span class="price cheap">~0,039 $ · ~8 s</span></h2>
-  <p class="h2sub">Replicate / Google · rouge vif, fidélité parfaite, le combo le moins cher + le plus rapide</p>
+  <h2>nano-banana <span class="tag-val">★ recommandé</span> <span class="spd">très rapide</span></h2>
+  <p class="h2sub">rouge vif, fidélité parfaite à la forme et au cadrage</p>
   <div class="balist">
-    <div class="ba"><img src="ba/nanobanana_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b><span class="price cheap">~0,039 $</span></div></div>
-    <div class="ba"><img src="ba/nanobanana_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b><span class="price cheap">~0,039 $</span></div></div>
-    <div class="ba"><img src="ba/nanobanana_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b><span class="price cheap">~0,039 $</span></div></div>
+    <div class="ba"><img src="ba/nanobanana_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/nanobanana_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/nanobanana_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b></div></div>
   </div>
 </section>
 
 <section>
-  <h2>Qwen-Image-Edit-Plus 🇨🇳 <span class="price cheap">~0,03 $ · ~8 s</span></h2>
-  <p class="h2sub">Replicate / Alibaba · le moins cher · rouge vif légèrement rosé, très fidèle</p>
+  <h2>Qwen-Image-Edit-Plus <span class="spd">très rapide</span></h2>
+  <p class="h2sub">rouge vif légèrement rosé, très fidèle</p>
   <div class="balist">
-    <div class="ba"><img src="ba/qwen_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b><span class="price cheap">~0,03 $</span></div></div>
-    <div class="ba"><img src="ba/qwen_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b><span class="price cheap">~0,03 $</span></div></div>
-    <div class="ba"><img src="ba/qwen_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b><span class="price cheap">~0,03 $</span></div></div>
+    <div class="ba"><img src="ba/qwen_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/qwen_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/qwen_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b></div></div>
   </div>
 </section>
 
 <section>
-  <h2>Seedream 4.5 🇨🇳 <span class="tag-prem">premium</span> <span class="price prem">~0,04 $ · ~30 s · 2K</span></h2>
-  <p class="h2sub">Replicate / ByteDance · velours crimson profond, le plus photoréaliste, ombre douce au sol</p>
+  <h2>Seedream 4.5 <span class="tag-prem">premium</span> <span class="spd">rapide · 2K</span></h2>
+  <p class="h2sub">velours crimson profond, le plus photoréaliste, ombre douce au sol</p>
   <div class="balist">
-    <div class="ba"><img src="ba/seedream_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b><span class="price prem">~0,04 $</span></div></div>
-    <div class="ba"><img src="ba/seedream_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b><span class="price prem">~0,04 $</span></div></div>
-    <div class="ba"><img src="ba/seedream_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b><span class="price prem">~0,04 $</span></div></div>
+    <div class="ba"><img src="ba/seedream_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/seedream_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/seedream_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b></div></div>
   </div>
 </section>
 
 <section>
-  <h2>FLUX.2 Pro <span class="price">~0,05 $ · ~16 s</span></h2>
-  <p class="h2sub">Replicate / Black Forest Labs · rouge brillant satiné (un peu plus glossy que le swatch mat)</p>
+  <h2>FLUX.2 Pro <span class="spd">rapide</span></h2>
+  <p class="h2sub">rouge brillant satiné (un peu plus glossy que le tissu mat)</p>
   <div class="balist">
-    <div class="ba"><img src="ba/flux2_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b><span class="price">~0,05 $</span></div></div>
-    <div class="ba"><img src="ba/flux2_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b><span class="price">~0,05 $</span></div></div>
-    <div class="ba"><img src="ba/flux2_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b><span class="price">~0,05 $</span></div></div>
+    <div class="ba"><img src="ba/flux2_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/flux2_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/flux2_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b></div></div>
   </div>
 </section>
 
 <section>
-  <h2>Nano Banana Pro <span class="tag-prem">★ premium</span> <span class="price prem">~0,134 $ · ~30 s · 2K</span></h2>
-  <p class="h2sub">Replicate / Google (Gemini 3 Pro Image) · la meilleure qualité globale, 2K, mais ~3-4× le prix des "value"</p>
+  <h2>Nano Banana Pro <span class="tag-prem">premium</span> <span class="spd">rapide · 2K</span></h2>
+  <p class="h2sub">la meilleure qualité globale, sortie 2K</p>
   <div class="balist">
-    <div class="ba"><img src="ba/nanopro_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b><span class="price prem">~0,134 $</span></div></div>
-    <div class="ba"><img src="ba/nanopro_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b><span class="price prem">~0,134 $</span></div></div>
-    <div class="ba"><img src="ba/nanopro_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b><span class="price prem">~0,134 $</span></div></div>
+    <div class="ba"><img src="ba/nanopro_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/nanopro_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/nanopro_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b></div></div>
   </div>
 </section>
 
 <section>
-  <h2>gpt-image-2 (high) <span class="price hi">~0,24 $ · ~170 s</span></h2>
-  <p class="h2sub">OpenAI · qualité solide mais le plus cher et le plus lent du panel</p>
+  <h2>gpt-image-2 (high) <span class="spd">plus lent</span></h2>
+  <p class="h2sub">qualité solide</p>
   <div class="balist">
-    <div class="ba"><img src="ba/gptimage2_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b><span class="price hi">~0,24 $</span></div></div>
-    <div class="ba"><img src="ba/gptimage2_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b><span class="price hi">~0,24 $</span></div></div>
-    <div class="ba"><img src="ba/gptimage2_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b><span class="price hi">~0,24 $</span></div></div>
+    <div class="ba"><img src="ba/gptimage2_vue1.jpg"><div class="cap"><b>Vue 1 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/gptimage2_vue2.jpg"><div class="cap"><b>Vue 2 — avant / après</b></div></div>
+    <div class="ba"><img src="ba/gptimage2_vue3.jpg"><div class="cap"><b>Vue 3 — avant / après</b></div></div>
   </div>
 </section>
 
 <footer>
-  Prix /image (Replicate sauf OpenAI) : Qwen ~0,03 $ · nano-banana 0,039 $ · Seedream 4.5 ~0,04 $ · FLUX.2 Pro ~0,05 $ · Nano Banana Pro 0,134 $ (4K : 0,24 $) · gpt-image-2 high ~0,24 $ (OpenAI, low/medium = 0,03 / 0,08 $).
-  Le swatch est passé en 2ᵉ image de référence à chaque modèle. Sorties 1024px (nano-banana, Qwen, gpt-image-2, FLUX) à 2K (Seedream, Nano Banana Pro), affichées à l'identique. Imagen 4 = text-to-image, non éligible à l'édition.
+  Réhabillage généré par IA à partir des vues catalogue · le tissu rouge est donné en référence à chaque rendu · clic sur une image pour l'agrandir.
 </footer>
 
 <div id="lb"><img src=""></div>
